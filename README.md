@@ -1,4 +1,6 @@
-# md-paste
+<p align="center">
+  <img src="assets/banner.png" alt="md-paste: rich text in, Markdown out" width="800">
+</p>
 
 md-paste converts rich text (HTML) on your clipboard to Markdown and writes the result back to the clipboard, so you can paste it straight into a Markdown editor. It is a native CLI for macOS and Windows, and it can also run as a menu bar app (macOS) or a system tray app (Windows).
 
